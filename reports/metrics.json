@@ -1,0 +1,49 @@
+{
+    "model_architecture": "MobileNetV2 Transfer Learning",
+    "input_shape": [
+        224,
+        224,
+        3
+    ],
+    "class_names": [
+        "apple_scab",
+        "black_rot",
+        "cedar_apple_rust",
+        "healthy"
+    ],
+    "test_accuracy": 0.9861,
+    "test_loss": 0.1087,
+    "healthy_precision": 98.81,
+    "healthy_recall": 99.2,
+    "healthy_f1": 99.01,
+    "healthy_false_disease_rate": 0.8,
+    "confidence_threshold": 0.75,
+    "per_class_metrics": {
+        "apple_scab": {
+            "precision": 0.9653,
+            "recall": 0.9921,
+            "f1-score": 0.9785,
+            "support": 504.0
+        },
+        "black_rot": {
+            "precision": 0.996,
+            "recall": 0.992,
+            "f1-score": 0.994,
+            "support": 497.0
+        },
+        "cedar_apple_rust": {
+            "precision": 0.9977,
+            "recall": 0.9659,
+            "f1-score": 0.9815,
+            "support": 440.0
+        },
+        "healthy": {
+            "precision": 0.9881,
+            "recall": 0.992,
+            "f1-score": 0.9901,
+            "support": 502.0
+        }
+    },
+    "macro_f1": 0.986,
+    "weighted_f1": 0.9861
+}

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="text-center">
+    <h2 class="text-success fw-bold" data-key="hero_h2">🌱 Upload an Apple Leaf Image</h2>
+    <p class="text-muted" data-key="hero_p">Get instant disease detection, precautions, and treatment tips.</p>
+
+    <img src="{{ url_for('static', filename='apple_demo.jpeg') }}" class="example-img rounded shadow-sm mb-3" alt="Apple Leaf Example">
+
+    <form id="upload-file" method="post" enctype="multipart/form-data" class="p-4 border rounded-4 bg-light shadow-sm">
+        <label for="imageUpload" class="upload-label btn btn-success btn-lg px-4 py-2" data-key="choose_btn">Choose Image</label>
+        <input type="file" name="file" id="imageUpload" accept=".png, .jpg, .jpeg">
+    </form>
+
+    <div class="mt-4 p-3 bg-light rounded-4 shadow-sm border">
+        <h6 class="fw-bold text-muted mb-2">🧪 Quick Presentation Demo: Click any verified sample leaf</h6>
+        <div class="d-flex justify-content-center flex-wrap gap-2 mt-2">
+            <button type="button" class="btn btn-outline-success btn-sm rounded-pill px-3 sample-btn" data-img="/static/samples/healthy_leaf.jpg" data-name="healthy_leaf.jpg">🌿 Healthy Leaf</button>
+            <button type="button" class="btn btn-outline-danger btn-sm rounded-pill px-3 sample-btn" data-img="/static/samples/apple_scab.jpg" data-name="apple_scab.jpg">🍎 Apple Scab</button>
+            <button type="button" class="btn btn-outline-dark btn-sm rounded-pill px-3 sample-btn" data-img="/static/samples/black_rot.jpg" data-name="black_rot.jpg">🍂 Black Rot</button>
+            <button type="button" class="btn btn-outline-warning text-dark btn-sm rounded-pill px-3 sample-btn" data-img="/static/samples/cedar_apple_rust.jpg" data-name="cedar_apple_rust.jpg">🍁 Cedar Apple Rust</button>
+        </div>
+    </div>
+
+    <div class="image-section mt-3" style="display:none;">
+        <div class="img-preview mx-auto mt-3 shadow-sm border rounded-4" id="imagePreview"></div>
+        <button type="button" class="btn btn-primary btn-lg mt-3 px-4" id="btn-predict" data-key="predict_btn">🔍 Predict Disease</button>
+    </div>
+
+    <div class="loader mt-4" style="display:none;"></div>
+    <div id="result" class="mt-4"></div>
+</div>
+{% endblock %}

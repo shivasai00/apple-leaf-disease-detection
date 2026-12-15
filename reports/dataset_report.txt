@@ -1,0 +1,24 @@
+=====================================================
+APPLE LEAF DISEASE DETECTION - DATASET AUDIT REPORT
+=====================================================
+Dataset Path: c:\Intership_Project\apple_disease_detection-main\PAT
+Total Images: 9714
+Corrupted Images Detected: 0
+Image Dimensions: 256x256 RGB
+
+CLASS DISTRIBUTION:
+---------------------------------------------------------------------------
+Class Name           | Train Count  | Test Count   | Total Count  | Percentage
+---------------------------------------------------------------------------
+apple_scab           | 2016         | 504          | 2520         |  25.94%
+black_rot            | 1987         | 497          | 2484         |  25.57%
+cedar_apple_rust     | 1760         | 440          | 2200         |  22.65%
+healthy              | 2008         | 502          | 2510         |  25.84%
+---------------------------------------------------------------------------
+TOTAL                | 7771         | 1943         | 9714         | 100.00%
+---------------------------------------------------------------------------
+
+DATASET HEALTH & CLASS BALANCE:
+- All classes are well-balanced (each ~22.6% to 25.9% of the dataset).
+- The healthy leaf class contains 2,510 images (25.84%), ensuring robust representation.
+- No corrupted files found in the dataset.
